@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  /* Extracted directly from official AKAM Physiotherapy Centre logo */
+  --akam-primary: #0a4145;
+  --akam-primary-dark: #053d42;
+  --akam-primary-deep: #023a3e;
+  --akam-primary-mid: #2c595c;
+  --akam-primary-soft: #e6efef;
+
+  --akam-gold: #a47c34;
+  --akam-gold-hover: #8b6728;
+  --akam-gold-soft: #f7f1e3;
+
+  --akam-light-bg: #f5f6f6;
+  --akam-surface-muted: #ebefef;
+  --akam-white: #feffff;
+  --akam-dark-surface: #053d42;
+  --akam-ink: #072b2e;
+  --akam-muted: #3f5b5d;
+  --akam-border: rgba(10, 65, 69, 0.14);
+  --container-max: 1680px;
+}
+
+@theme inline {
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--akam-light-bg);
+  color: var(--akam-ink);
+}
+
+body {
+  background-color: var(--akam-light-bg);
+  color: var(--akam-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reusable layout & spacing tokens */
+.akam-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1rem, 2.5vw, 2.25rem);
+  padding-right: clamp(1rem, 2.5vw, 2.25rem);
+}
+
+.akam-section {
+  padding-top: clamp(3.5rem, 6.5vw, 6rem);
+  padding-bottom: clamp(3.5rem, 6.5vw, 6rem);
+}
+
+.akam-section-tight {
+  padding-top: clamp(2.5rem, 4.5vw, 4rem);
+  padding-bottom: clamp(2.5rem, 4.5vw, 4rem);
+}
+
+.akam-card {
+  background-color: var(--akam-white);
+  border: 1px solid var(--akam-border);
+  border-radius: 1.5rem;
+  box-shadow: 0 12px 32px -18px rgba(5, 61, 66, 0.14);
+}
+
+.akam-glass {
+  background: rgba(245, 246, 246, 0.9);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid var(--akam-gold);
+  outline-offset: 3px;
+}
+
+/* Subtle organic breathing motion for photorealistic human stage */
+@keyframes akam-gentle-breath {
+  0%,
+  100% {
+    transform: scale(1) translateY(0px);
+  }
+  50% {
+    transform: scale(1.016) translateY(-2px);
+  }
+}
+
+.akam-breathing {
+  animation: akam-gentle-breath 6.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .akam-breathing {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

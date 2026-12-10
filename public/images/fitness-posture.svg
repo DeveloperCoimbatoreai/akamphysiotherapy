@@ -1,0 +1,22 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#FAF8F5"/>
+  <rect x="64" y="64" width="1072" height="672" rx="36" fill="#F2ECE4" fill-opacity="0.65"/>
+  <!-- Studio daylight window -->
+  <rect x="140" y="120" width="280" height="440" rx="24" fill="#E6F2F0" stroke="#134E4A" stroke-opacity="0.18" stroke-width="2"/>
+  <line x1="280" y1="120" x2="280" y2="560" stroke="#134E4A" stroke-opacity="0.12" stroke-width="2"/>
+  <line x1="140" y1="340" x2="420" y2="340" stroke="#134E4A" stroke-opacity="0.12" stroke-width="2"/>
+  <!-- Floor mat -->
+  <rect x="460" y="610" width="520" height="28" rx="14" fill="#134E4A" fill-opacity="0.2"/>
+  <!-- Posture & alignment diagram figure -->
+  <line x1="720" y1="160" x2="720" y2="624" stroke="#5E8B7E" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="720" cy="212" r="32" fill="#FAF8F5" stroke="#134E4A" stroke-width="4"/>
+  <path d="M720 256V432" stroke="#134E4A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M720 286C672 260 636 226 606 184" stroke="#B85D3B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M720 286C768 260 804 226 834 184" stroke="#B85D3B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M720 432L676 610" stroke="#134E4A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M720 432L764 610" stroke="#134E4A" stroke-width="7" stroke-linecap="round"/>
+  <!-- Alignment circles -->
+  <circle cx="720" cy="286" r="10" fill="#B85D3B"/>
+  <circle cx="720" cy="360" r="8" fill="#134E4A"/>
+  <circle cx="720" cy="432" r="10" fill="#5E8B7E"/>
+</svg>

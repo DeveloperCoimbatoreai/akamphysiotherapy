@@ -1,0 +1,77 @@
+<svg width="640" height="580" viewBox="0 0 640 580" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3D Physiotherapy Illustration for Dr. V.C. Agathian PT">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="640" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#053D42"/>
+      <stop offset="55%" stop-color="#0A4145"/>
+      <stop offset="100%" stop-color="#023A3E"/>
+    </linearGradient>
+    <radialGradient id="haloM" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#D6C296" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#0A4145" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinM" x1="260" y1="110" x2="380" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5B48C"/>
+      <stop offset="60%" stop-color="#D1986E"/>
+      <stop offset="100%" stop-color="#B97D55"/>
+    </linearGradient>
+    <linearGradient id="coatM" x1="170" y1="300" x2="470" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEFFFF"/>
+      <stop offset="55%" stop-color="#E6EFEF"/>
+      <stop offset="100%" stop-color="#C8DADA"/>
+    </linearGradient>
+    <linearGradient id="scrubM" x1="260" y1="300" x2="380" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#135A5F"/>
+      <stop offset="100%" stop-color="#053D42"/>
+    </linearGradient>
+    <linearGradient id="goldM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6B65C"/>
+      <stop offset="100%" stop-color="#A47C34"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="580" fill="url(#bgM)"/>
+  <circle cx="320" cy="230" r="230" fill="url(#haloM)"/>
+  <circle cx="320" cy="250" r="190" stroke="#D6C296" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+  <!-- Soft 3D Shoulders & Clinical Coat -->
+  <path d="M126 580 C130 430, 178 340, 266 318 L374 318 C462 340, 510 430, 514 580 Z" fill="url(#coatM)"/>
+  <!-- Inner AKAM Teal Physio Polo / Scrub -->
+  <path d="M256 318 L320 468 L384 318 Z" fill="url(#scrubM)"/>
+  <!-- Coat Lapels with 3D depth -->
+  <path d="M262 318 L226 392 L254 410 L238 438 L314 548 L272 348 Z" fill="#FEFFFF" fill-opacity="0.88"/>
+  <path d="M378 318 L414 392 L386 410 L402 438 L326 548 L368 348 Z" fill="#D4E3E3"/>
+  <!-- Gold ID Badge on Pocket -->
+  <rect x="386" y="428" width="54" height="32" rx="8" fill="#053D42" stroke="url(#goldM)" stroke-width="2"/>
+  <line x1="398" y1="440" x2="428" y2="440" stroke="#D6C296" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="398" y1="449" x2="420" y2="449" stroke="#FEFFFF" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Neck with soft shadow -->
+  <rect x="288" y="266" width="64" height="62" rx="24" fill="url(#skinM)"/>
+  <ellipse cx="320" cy="286" rx="30" ry="12" fill="#8C5939" fill-opacity="0.28"/>
+
+  <!-- Stethoscope draped naturally -->
+  <path d="M256 318 C240 374, 246 436, 272 470" stroke="#072B2E" stroke-width="9" stroke-linecap="round"/>
+  <path d="M384 318 C400 374, 394 436, 366 468" stroke="#072B2E" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="272" cy="476" r="16" fill="url(#goldM)" stroke="#053D42" stroke-width="3"/>
+  <circle cx="272" cy="476" r="6" fill="#FEFFFF"/>
+
+  <!-- 3D Stylized Male Head -->
+  <ellipse cx="242" cy="202" rx="14" ry="22" fill="#C98D64"/>
+  <ellipse cx="398" cy="202" rx="14" ry="22" fill="#C98D64"/>
+  <rect x="248" y="106" width="144" height="176" rx="68" fill="url(#skinM)"/>
+
+  <!-- Sculpted Hair -->
+  <path d="M244 186 C236 124, 270 84, 326 84 C378 84, 406 116, 398 184 C388 148, 366 132, 322 130 C282 128, 256 148, 244 186 Z" fill="#1E2829"/>
+  <!-- Neat Beard / Jawline Contour -->
+  <path d="M254 222 C258 262, 286 286, 320 286 C354 286, 382 262, 386 222 C376 244, 354 256, 320 256 C286 256, 264 244, 254 222 Z" fill="#1E2829" fill-opacity="0.82"/>
+
+  <!-- Warm Friendly Face -->
+  <path d="M276 176 Q292 168 306 175" stroke="#1E2829" stroke-width="4" stroke-linecap="round"/>
+  <path d="M334 175 Q348 168 364 176" stroke="#1E2829" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="292" cy="196" r="6.5" fill="#162120"/>
+  <circle cx="348" cy="196" r="6.5" fill="#162120"/>
+  <circle cx="294" cy="194" r="2" fill="#FEFFFF"/>
+  <circle cx="350" cy="194" r="2" fill="#FEFFFF"/>
+  <path d="M320 198 L316 222 Q320 226 326 222" stroke="#9E6844" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M298 242 Q320 256 342 242" stroke="#FEFFFF" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>

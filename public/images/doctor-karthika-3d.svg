@@ -1,0 +1,79 @@
+<svg width="640" height="580" viewBox="0 0 640 580" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3D Physiotherapy Illustration for Dr. Karthika Moorthy PT">
+  <defs>
+    <linearGradient id="bgF" x1="0" y1="0" x2="640" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#053D42"/>
+      <stop offset="55%" stop-color="#0A4145"/>
+      <stop offset="100%" stop-color="#023A3E"/>
+    </linearGradient>
+    <radialGradient id="haloF" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#D6C296" stop-opacity="0.34"/>
+      <stop offset="70%" stop-color="#0A4145" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skinF" x1="260" y1="110" x2="380" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EBC09C"/>
+      <stop offset="60%" stop-color="#D7A179"/>
+      <stop offset="100%" stop-color="#BE855E"/>
+    </linearGradient>
+    <linearGradient id="coatF" x1="170" y1="300" x2="470" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEFFFF"/>
+      <stop offset="55%" stop-color="#E6EFEF"/>
+      <stop offset="100%" stop-color="#C8DADA"/>
+    </linearGradient>
+    <linearGradient id="scrubF" x1="260" y1="300" x2="380" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#135A5F"/>
+      <stop offset="100%" stop-color="#053D42"/>
+    </linearGradient>
+    <linearGradient id="goldF" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6B65C"/>
+      <stop offset="100%" stop-color="#A47C34"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="580" fill="url(#bgF)"/>
+  <circle cx="320" cy="230" r="230" fill="url(#haloF)"/>
+  <circle cx="320" cy="250" r="190" stroke="#D6C296" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+  <!-- Back Hair Volume -->
+  <path d="M222 184 C216 250, 224 316, 246 346 L394 346 C416 316, 424 250, 418 184 C412 108, 372 78, 320 78 C268 78, 228 108, 222 184 Z" fill="#1D2627"/>
+
+  <!-- Soft 3D Shoulders & Clinical Coat -->
+  <path d="M138 580 C142 436, 186 346, 270 322 L370 322 C454 346, 498 436, 502 580 Z" fill="url(#coatF)"/>
+  <path d="M262 322 L320 464 L378 322 Z" fill="url(#scrubF)"/>
+  <path d="M266 322 L232 394 L258 412 L244 438 L314 546 L276 350 Z" fill="#FEFFFF" fill-opacity="0.9"/>
+  <path d="M374 322 L408 394 L382 412 L396 438 L326 546 L364 350 Z" fill="#D4E3E3"/>
+
+  <!-- Gold ID Badge -->
+  <rect x="382" y="430" width="52" height="30" rx="8" fill="#053D42" stroke="url(#goldF)" stroke-width="2"/>
+  <line x1="394" y1="441" x2="422" y2="441" stroke="#D6C296" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="394" y1="450" x2="414" y2="450" stroke="#FEFFFF" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Neck -->
+  <rect x="292" y="264" width="56" height="64" rx="22" fill="url(#skinF)"/>
+  <ellipse cx="320" cy="284" rx="26" ry="10" fill="#8C5939" fill-opacity="0.24"/>
+
+  <!-- Stethoscope -->
+  <path d="M262 322 C246 376, 252 436, 276 468" stroke="#072B2E" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M378 322 C394 376, 388 436, 362 466" stroke="#072B2E" stroke-width="8.5" stroke-linecap="round"/>
+  <circle cx="276" cy="474" r="15" fill="url(#goldF)" stroke="#053D42" stroke-width="3"/>
+  <circle cx="276" cy="474" r="5.5" fill="#FEFFFF"/>
+
+  <!-- 3D Stylized Female Face -->
+  <rect x="252" y="108" width="136" height="170" rx="66" fill="url(#skinF)"/>
+  <!-- Front Hair Parting -->
+  <path d="M248 180 C252 126, 282 98, 326 98 C364 98, 388 124, 392 178 C374 148, 354 134, 326 126 C292 134, 266 152, 248 180 Z" fill="#1D2627"/>
+  <!-- Small Gold Earrings -->
+  <circle cx="249" cy="216" r="5" fill="url(#goldF)"/>
+  <circle cx="391" cy="216" r="5" fill="url(#goldF)"/>
+
+  <!-- Warm Expressive Features -->
+  <path d="M278 178 Q292 171 306 177" stroke="#1D2627" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M334 177 Q348 171 362 178" stroke="#1D2627" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="293" cy="196" r="6" fill="#162120"/>
+  <circle cx="347" cy="196" r="6" fill="#162120"/>
+  <circle cx="295" cy="194" r="2" fill="#FEFFFF"/>
+  <circle cx="349" cy="194" r="2" fill="#FEFFFF"/>
+  <!-- Small traditional bindi -->
+  <circle cx="320" cy="176" r="3" fill="#A47C34"/>
+  <path d="M320 198 L317 218 Q320 222 324 218" stroke="#A6704C" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <path d="M300 240 Q320 254 340 240" stroke="#B85D48" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+</svg>

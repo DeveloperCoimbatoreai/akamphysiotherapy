@@ -1,0 +1,30 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#E6F2F0"/>
+      <stop offset="100%" stop-color="#D9C5B2" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 180) rotate(90) scale(260)">
+      <stop stop-color="#FBF0EC"/>
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="920" cy="180" r="260" fill="url(#sun)"/>
+  <!-- Architectural veranda arches -->
+  <path d="M120 720V260C120 160 220 100 320 100C420 100 520 160 520 260V720" stroke="#134E4A" stroke-opacity="0.14" stroke-width="3"/>
+  <path d="M560 720V260C560 160 660 100 760 100C860 100 960 160 960 260V720" stroke="#134E4A" stroke-opacity="0.14" stroke-width="3"/>
+  <!-- Ground horizon -->
+  <path d="M0 640C280 610 560 650 860 620C1020 604 1120 614 1200 628V800H0V640Z" fill="#134E4A" fill-opacity="0.08"/>
+  <!-- Confident walking figure silhouette in warm editorial line art -->
+  <circle cx="620" cy="252" r="34" fill="#FAF8F5" stroke="#134E4A" stroke-width="4"/>
+  <path d="M620 296C626 355 614 405 620 452" stroke="#134E4A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M618 320C572 342 544 374 520 402" stroke="#5E8B7E" stroke-width="6" stroke-linecap="round"/>
+  <path d="M622 320C676 300 714 270 744 236" stroke="#B85D3B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M620 452L568 576L540 658" stroke="#134E4A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M620 452L678 566L722 652" stroke="#134E4A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Motion arc -->
+  <path d="M440 480C500 390 710 340 830 410" stroke="#B85D3B" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round"/>
+  <circle cx="830" cy="410" r="8" fill="#B85D3B"/>
+</svg>

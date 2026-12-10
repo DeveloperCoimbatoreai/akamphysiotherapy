@@ -121,7 +121,7 @@ export function AppointmentForm() {
         }
         setServerError(
           data.error ||
-            "Please review the form details or call 9994118932 directly."
+            "Please review the form details or call 9488505059 / 9487720977 directly."
         );
         return;
       }
@@ -133,7 +133,7 @@ export function AppointmentForm() {
       });
     } catch {
       setServerError(
-        "Unable to submit right now. Please call 9994118932 or send via WhatsApp."
+        "Unable to submit right now. Please call 9488505059 / 9487720977 or send via WhatsApp."
       );
     } finally {
       setSubmitting(false);

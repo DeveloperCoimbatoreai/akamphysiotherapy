@@ -7,7 +7,7 @@ import { AppointmentForm } from "@/components/contact/AppointmentForm";
 export const metadata: Metadata = {
   title: "Contact & Appointment",
   description:
-    "Book an appointment at AKAM Physiotherapy Centre in Sundarapuram, Coimbatore. Call 9994118932 or send your appointment request via WhatsApp.",
+    "Book an appointment at AKAM Physiotherapy Centre in Sundarapuram, Coimbatore. Call 9488505059 or 9487720977, or send your appointment request via WhatsApp.",
 };
 
 export default function ContactPage() {
@@ -63,12 +63,20 @@ export default function ContactPage() {
                       <p className="font-semibold text-[#072B2E]">
                         Phone Appointment Desk
                       </p>
-                      <a
-                        href={BRAND.phoneHref}
-                        className="mt-0.5 inline-block text-base font-semibold text-[#0A4145] underline-offset-4 hover:underline"
-                      >
-                        {BRAND.phoneDisplay}
-                      </a>
+                      <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1">
+                        <a
+                          href={BRAND.phoneHref}
+                          className="inline-block text-base font-semibold text-[#0A4145] underline-offset-4 hover:underline"
+                        >
+                          {BRAND.phoneDisplay}
+                        </a>
+                        <a
+                          href={BRAND.secondaryPhoneHref}
+                          className="inline-block text-base font-semibold text-[#0A4145] underline-offset-4 hover:underline"
+                        >
+                          {BRAND.secondaryPhoneDisplay}
+                        </a>
+                      </div>
                     </div>
                   </div>
                 </div>

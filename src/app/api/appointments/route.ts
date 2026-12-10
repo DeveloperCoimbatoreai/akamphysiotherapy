@@ -104,7 +104,7 @@ export async function POST(request: Request) {
           {
             ok: false,
             error:
-              "Appointment server could not process the request right now. Please send via WhatsApp or call 9994118932.",
+              "Appointment server could not process the request right now. Please send via WhatsApp or call 9488505059 / 9487720977.",
           },
           { status: 502 }
         );
@@ -122,7 +122,7 @@ export async function POST(request: Request) {
         {
           ok: false,
           error:
-            "Unable to reach the appointment server right now. You can send these validated details directly via WhatsApp or call 9994118932.",
+            "Unable to reach the appointment server right now. You can send these validated details directly via WhatsApp or call 9488505059 / 9487720977.",
         },
         { status: 502 }
       );
@@ -135,6 +135,6 @@ export async function POST(request: Request) {
     submitted: false,
     mode: "whatsapp_handoff",
     message:
-      "Your details are validated. No online clinic server is currently connected, so please click below to send this request directly on WhatsApp or call 9994118932.",
+      "Your details are validated. No online clinic server is currently connected, so please click below to send this request directly on WhatsApp or call 9488505059 / 9487720977.",
   });
 }

@@ -1,6 +1,6 @@
 # AKAM Physiotherapy Centre Website
 
-Modern, responsive five-page healthcare website for **AKAM Physiotherapy Centre** (Sundarapuram, Coimbatore, Tamil Nadu | Phone: `9994118932`).
+Modern, responsive five-page healthcare website for **AKAM Physiotherapy Centre** (Sundarapuram, Coimbatore, Tamil Nadu | Phone: `9488505059`, `9487720977`).
 
 **Brand Statement:** *Healing Starts At Home. Healing Starts At AKAM.*  
 **Treatment Philosophy:** *Fix Appointment → Fix Problem → Fit Better Life*
@@ -11,7 +11,7 @@ Modern, responsive five-page healthcare website for **AKAM Physiotherapy Centre*
 2. `/about` — About Us (Clinic story, Philosophy banner, 4 Editorial Approach sections, Founders & Doctors, Educational Insights)
 3. `/services` — Services (Scroll-linked 3D Hero, Interactive 4-Step Process Timeline, All 6 Service Cards with 3D Detail Modal, Doctors, Our Promise)
 4. `/doctors` — Our Doctors (Dr. V.C. Agathian PT & Dr. Karthika Moorthy PT profiles and combined clinical statement)
-5. `/contact` — Contact & Appointment (Clickable phone `tel:9994118932`, WhatsApp integration, Validated Appointment Form, Area & Directions)
+5. `/contact` — Contact & Appointment (Clickable phones `tel:9488505059` & `tel:9487720977`, WhatsApp integration, Validated Appointment Form, Area & Directions)
 
 ## Local Development & Production Build
 
@@ -32,7 +32,7 @@ npm run start
 
 `POST /api/appointments` validates patient inputs server-side:
 - If `APPOINTMENT_WEBHOOK_URL` (and optional `APPOINTMENT_WEBHOOK_SECRET`) is set in `.env`, the API forwards the validated request to your clinic backend/CRM.
-- When no backend webhook is configured, the form validates inputs and provides a direct **Send Appointment via WhatsApp** button (`https://wa.me/919994118932?text=...`) pre-filled only when the user clicks to send.
+- When no backend webhook is configured, the form validates inputs and provides a direct **Send Appointment via WhatsApp** button (`https://wa.me/919488505059?text=...`) pre-filled only when the user clicks to send.
 
 ## SSL / HTTPS Production Deployment
 

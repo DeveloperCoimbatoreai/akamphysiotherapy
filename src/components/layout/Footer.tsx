@@ -107,13 +107,22 @@ export function Footer() {
                 <span>{BRAND.location}</span>
               </div>
 
-              <a
-                href={BRAND.phoneHref}
-                className="flex items-center gap-3 font-semibold text-[#F5F6F6] transition hover:text-[#D6C296]"
-              >
-                <Phone className="h-4 w-4 shrink-0 text-[#A47C34]" />
-                <span>{BRAND.phoneDisplay}</span>
-              </a>
+              <div className="space-y-2">
+                <a
+                  href={BRAND.phoneHref}
+                  className="flex items-center gap-3 font-semibold text-[#F5F6F6] transition hover:text-[#D6C296]"
+                >
+                  <Phone className="h-4 w-4 shrink-0 text-[#A47C34]" />
+                  <span>{BRAND.phoneDisplay}</span>
+                </a>
+                <a
+                  href={BRAND.secondaryPhoneHref}
+                  className="flex items-center gap-3 font-semibold text-[#F5F6F6] transition hover:text-[#D6C296]"
+                >
+                  <Phone className="h-4 w-4 shrink-0 text-[#A47C34]" />
+                  <span>{BRAND.secondaryPhoneDisplay}</span>
+                </a>
+              </div>
 
               <div className="flex flex-wrap gap-2.5 pt-1">
                 <Link

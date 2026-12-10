@@ -1,6 +1,6 @@
 import React, { Suspense } from "react";
 import type { Metadata } from "next";
-import { ExternalLink, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, ExternalLink, MapPin, MessageCircle, Phone } from "lucide-react";
 import { BRAND } from "@/data/akam";
 import { AppointmentForm } from "@/components/contact/AppointmentForm";
 
@@ -77,6 +77,22 @@ export default function ContactPage() {
                           {BRAND.secondaryPhoneDisplay}
                         </a>
                       </div>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3.5">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#E6EFEF] text-[#0A4145]">
+                      <Clock className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <p className="font-semibold text-[#072B2E]">
+                        Appointment Timings
+                      </p>
+                      <p className="mt-0.5 text-[#3F5B5D]">
+                        Morning: 7:00 AM – 1:00 PM
+                      </p>
+                      <p className="text-[#3F5B5D]">
+                        Evening: 3:00 PM – 7:00 PM
+                      </p>
                     </div>
                   </div>
                 </div>

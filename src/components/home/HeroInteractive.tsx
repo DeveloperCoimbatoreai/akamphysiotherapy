@@ -24,7 +24,7 @@ export function HeroInteractive() {
             onError={() => setVideoFailed(true)}
             className="h-full w-full object-cover object-center"
           >
-            <source src="/videos/hero-physio.mp4" type="video/mp4" />
+            <source src="/videos/hero-physio-clinical.mp4" type="video/mp4" />
           </video>
         ) : (
           <Image

@@ -248,7 +248,7 @@ export const SERVICES: ServiceItem[] = [
     ],
     visualDirection:
       "A clean anatomical respiratory or chest model with subtle breathing animation.",
-    image: "/images/service-04-cardio.jpg",
+    image: "/images/service-04-cardio-v2.jpg",
     imageAlt:
       "Cardio pulmonary rehabilitation focused on breathing efficiency and steady daily stamina",
     modelMode: "cardio",

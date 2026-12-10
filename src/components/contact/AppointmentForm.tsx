@@ -29,9 +29,8 @@ interface SubmissionResult {
 }
 
 const TIME_SLOTS = [
-  "Morning (9:00 AM – 12:00 PM)",
-  "Afternoon (12:00 PM – 4:00 PM)",
-  "Evening (4:00 PM – 8:00 PM)",
+  "Morning (7:00 AM – 1:00 PM)",
+  "Evening (3:00 PM – 7:00 PM)",
 ];
 
 export function AppointmentForm() {

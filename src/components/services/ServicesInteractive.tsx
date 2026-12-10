@@ -81,7 +81,7 @@ export function ServicesHeroInteractive() {
               href="#six-services"
               className="inline-flex items-center gap-2 rounded-full border border-[#0A4145]/25 bg-white px-6 py-3.5 text-sm font-semibold text-[#0A4145] transition hover:bg-[#E6EFEF]/60"
             >
-              <span>View All 6 Services</span>
+              <span>View All Services</span>
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>
@@ -170,15 +170,21 @@ export function FourStepProcessInteractive() {
                   className="group text-left focus-visible:outline-none"
                 >
                   <div
-                    className={`flex h-12 w-12 items-center justify-center rounded-full border-2 font-mono text-sm font-bold transition ${
+                    className={`flex h-10 w-10 items-center justify-center rounded-full border-2 transition ${
                       isActive
-                        ? "border-[#A47C34] bg-[#A47C34] text-white shadow-md"
+                        ? "border-[#A47C34] bg-[#A47C34] shadow-md"
                         : idx < activeStep
-                        ? "border-[#0A4145] bg-[#0A4145] text-white"
-                        : "border-[#0A4145]/25 bg-[#F5F6F6] text-[#0A4145] group-hover:border-[#0A4145]"
+                        ? "border-[#0A4145] bg-[#0A4145]"
+                        : "border-[#0A4145]/25 bg-[#F5F6F6] group-hover:border-[#0A4145]"
                     }`}
                   >
-                    {step.number}
+                    <span
+                      className={`h-2.5 w-2.5 rounded-full ${
+                        isActive || idx < activeStep
+                          ? "bg-[#FEFFFF]"
+                          : "bg-[#0A4145]/45"
+                      }`}
+                    />
                   </div>
                   <div
                     className={`mt-5 rounded-3xl border p-5 transition ${
@@ -215,18 +221,13 @@ export function FourStepProcessInteractive() {
                 }`}
               >
                 <span
-                  className={`absolute -left-[35px] top-5 flex h-7 w-7 items-center justify-center rounded-full font-mono text-[11px] font-bold ${
-                    isActive
-                      ? "bg-[#A47C34] text-white"
-                      : "bg-[#0A4145] text-white"
+                  className={`absolute -left-[33px] top-6 flex h-5 w-5 items-center justify-center rounded-full ${
+                    isActive ? "bg-[#A47C34]" : "bg-[#0A4145]"
                   }`}
                 >
-                  {step.number}
+                  <span className="h-2 w-2 rounded-full bg-[#FEFFFF]" />
                 </span>
-                <span className="font-mono text-xs font-semibold text-[#A47C34]">
-                  STEP {step.number}
-                </span>
-                <h3 className="mt-1 font-display text-xl font-semibold text-[#072B2E]">
+                <h3 className="font-display text-xl font-semibold text-[#072B2E]">
                   {step.title}
                 </h3>
                 <p className="mt-2 text-sm font-medium italic text-[#0A4145]">
@@ -254,7 +255,7 @@ export function FourStepProcessInteractive() {
             </div>
             <div className="lg:col-span-7">
               <span className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#A47C34]">
-                Active Stage · Step {currentStep.number}
+                Active Stage
               </span>
               <h3 className="mt-2 font-display text-2xl font-semibold text-[#072B2E] sm:text-3xl">
                 {currentStep.title}

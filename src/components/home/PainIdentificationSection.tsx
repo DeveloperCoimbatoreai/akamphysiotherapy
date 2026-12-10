@@ -106,6 +106,13 @@ export function PainIdentificationSection() {
   const activePos =
     bodyView === "front" ? selected.frontPos : selected.backPos;
 
+  // Numeric percentages for smooth spring camera pan + zoom (never jumps)
+  const targetX = parseFloat(activePos.x);
+  const targetY = parseFloat(activePos.y);
+  const zoomScale = isZoomed && !prefersReducedMotion ? 1.6 : 1;
+  const panX = isZoomed && !prefersReducedMotion ? `${(50 - targetX) * 1.15}%` : "0%";
+  const panY = isZoomed && !prefersReducedMotion ? `${(50 - targetY) * 1.15}%` : "0%";
+
   function handleSelectRegion(region: PainRegionConfig) {
     setSelectedId(region.id);
     setIsZoomed(true);
@@ -208,7 +215,7 @@ export function PainIdentificationSection() {
                 </div>
               </div>
 
-              {/* Aspect-Locked Figure with Smooth Close-Up Zoom */}
+              {/* Aspect-Locked Figure with Smooth Camera Pan & Close-Up Zoom */}
               <div className="relative z-10 mt-4 flex h-[430px] items-center justify-center overflow-hidden sm:h-[500px]">
                 <AnimatePresence mode="wait">
                   <motion.div
@@ -216,22 +223,26 @@ export function PainIdentificationSection() {
                     initial={
                       prefersReducedMotion
                         ? false
-                        : { opacity: 0, rotateY: -20 }
+                        : { opacity: 0, rotateY: -20, x: panX, y: panY, scale: zoomScale }
                     }
                     animate={{
                       opacity: 1,
                       rotateY: 0,
-                      scale: isZoomed && !prefersReducedMotion ? 1.55 : 1,
+                      x: panX,
+                      y: panY,
+                      scale: zoomScale,
                     }}
                     exit={
                       prefersReducedMotion
                         ? undefined
                         : { opacity: 0, rotateY: 20 }
                     }
-                    style={{
-                      transformOrigin: `${activePos.x} ${activePos.y}`,
+                    transition={{
+                      type: "spring",
+                      stiffness: 115,
+                      damping: 22,
+                      mass: 0.9,
                     }}
-                    transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                     className="relative aspect-[512/721] h-full max-w-full"
                   >
                     <Image
@@ -307,13 +318,24 @@ export function PainIdentificationSection() {
                       key={region.id}
                       type="button"
                       onClick={() => handleSelectRegion(region)}
-                      className={`rounded-full px-4 py-2 text-xs font-semibold transition ${
+                      className={`relative rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
                         active
-                          ? "bg-[#0A4145] text-[#FEFFFF] shadow-xs"
+                          ? "text-[#FEFFFF]"
                           : "bg-[#F5F6F6] text-[#072B2E] hover:bg-[#E6EFEF] hover:text-[#0A4145]"
                       }`}
                     >
-                      {region.label}
+                      {active && (
+                        <motion.span
+                          layoutId="akam-body-chip-pill"
+                          transition={{
+                            type: "spring",
+                            stiffness: 340,
+                            damping: 28,
+                          }}
+                          className="absolute inset-0 rounded-full bg-[#0A4145] shadow-xs"
+                        />
+                      )}
+                      <span className="relative z-10">{region.label}</span>
                     </button>
                   );
                 })}

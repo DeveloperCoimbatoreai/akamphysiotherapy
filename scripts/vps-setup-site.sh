@@ -34,9 +34,9 @@ if ! command -v pm2 >/dev/null 2>&1; then
   npm install -g pm2
 fi
 
-echo "==> Starting isolated static server on 127.0.0.1:${PORT} via PM2 (${PROJECT_NAME})..."
+echo "==> Starting isolated static server on port ${PORT} via PM2 (${PROJECT_NAME})..."
 pm2 delete "${PROJECT_NAME}" >/dev/null 2>&1 || true
-pm2 serve "${SITE_DIR}" "${PORT}" --name "${PROJECT_NAME}" --host 127.0.0.1
+pm2 serve "${SITE_DIR}" "${PORT}" --name "${PROJECT_NAME}"
 pm2 save
 
 echo "==> Writing isolated Nginx vhost: ${NGINX_AVAILABLE}"

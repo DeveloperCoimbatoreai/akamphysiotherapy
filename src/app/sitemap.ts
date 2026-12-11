@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://akamphysiotherapy.com";
+    process.env.NEXT_PUBLIC_SITE_URL || "https://akamphysiotherapycentre.in";
   const lastModified = new Date();
 
   return [

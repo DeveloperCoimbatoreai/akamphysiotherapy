@@ -24,10 +24,13 @@ const jetbrains = JetBrains_Mono({
 });
 
 const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://akamphysiotherapy.com";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://akamphysiotherapycentre.in";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: "/",
+  },
   title: {
     default: `${BRAND.name} | Sundarapuram, Coimbatore`,
     template: `%s | ${BRAND.name}`,

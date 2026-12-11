@@ -46,13 +46,14 @@ jobs:
           mkdir -p ~/.ssh
           printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
-          ssh-keyscan -p "$VPS_PORT" -H "$VPS_HOST" >> ~/.ssh/known_hosts
 
-          ssh -i ~/.ssh/deploy_key -p "$VPS_PORT" "${VPS_USER}@${VPS_HOST}" \
+          SSH_OPTS="-i ~/.ssh/deploy_key -p ${VPS_PORT} -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=30 -o ServerAliveInterval=15"
+
+          ssh $SSH_OPTS "${VPS_USER}@${VPS_HOST}" \
             "mkdir -p /var/www/guna/${PROJECT_NAME}/current"
 
           rsync -avz --delete \
-            -e "ssh -i ~/.ssh/deploy_key -p ${VPS_PORT}" \
+            -e "ssh $SSH_OPTS" \
             ./out/ \
             "${VPS_USER}@${VPS_HOST}:/var/www/guna/${PROJECT_NAME}/current/"
 

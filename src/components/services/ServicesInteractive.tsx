@@ -49,6 +49,11 @@ const SERVICE_VIDEO_SOURCES: Record<
     fallbackSrc:
       "https://videos.pexels.com/video-files/4536088/4536088-hd_1920_1080_25fps.mp4",
   },
+  "geriatric-care": {
+    localSrc: "/videos/service-07-geriatric.mp4",
+    fallbackSrc:
+      "https://videos.pexels.com/video-files/7579835/7579835-hd_1920_1080_25fps.mp4",
+  },
 };
 
 gsap.registerPlugin(ScrollTrigger);
@@ -295,7 +300,7 @@ export function SixServicesInteractive() {
       <div className="akam-container">
         <div className="max-w-2xl">
           <span className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#A47C34]">
-            Six Specialised Services
+            Specialised Services
           </span>
           <h2
             id="six-services-heading"

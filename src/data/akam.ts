@@ -277,7 +277,7 @@ export const SERVICES: ServiceItem[] = [
     ],
     visualDirection:
       "Play-based pediatric physiotherapy supporting posture, balance, and confident movement.",
-    image: "/images/service-05-geriatric.jpg",
+    image: "/images/service-05-pediatric.jpg",
     imageAlt:
       "Pediatric physiotherapy supporting healthy childhood posture, balance, and movement",
     modelMode: "geriatric",
@@ -316,6 +316,33 @@ export const SERVICES: ServiceItem[] = [
       "Personalised Training Plan",
       "Strength + Mobility Training",
       "Safe Return To Sport",
+    ],
+  },
+  {
+    number: "07",
+    slug: "geriatric-care",
+    title: "GERIATRIC CARE",
+    tagline: "Age Is Just A Number. Movement Is Life.",
+    shortDescription:
+      "Respectful, confidence-building physiotherapy tailored for senior citizens to reduce joint stiffness, prevent falls, and preserve everyday independence.",
+    conditions: [
+      "Elderly Care",
+      "Joint Pain",
+      "Balance & Falls Prevention",
+      "Walking Training",
+      "Independence For Senior Citizens",
+    ],
+    visualDirection:
+      "An elderly person walking confidently with supportive physiotherapy guidance.",
+    image: "/images/service-05-geriatric.jpg",
+    imageAlt:
+      "Senior citizen walking steadily with supportive physiotherapy guidance in a bright clinic",
+    modelMode: "geriatric",
+    highlightRegion: "knee",
+    whatToExpect: [
+      "Gentle joint comfort care paired with practical standing and walking practice.",
+      "Balance confidence drills designed to lower everyday fall risk at home.",
+      "Respectful, unhurried sessions that honour each senior's pace and dignity.",
     ],
   },
 ];

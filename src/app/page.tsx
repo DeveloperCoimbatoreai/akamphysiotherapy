@@ -145,7 +145,7 @@ export default function HomePage() {
               Clinical Care
             </span>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#072B2E] sm:text-4xl">
-              Six Specialised Rehabilitation Services
+              Specialised Rehabilitation Services
             </h2>
           </div>
 

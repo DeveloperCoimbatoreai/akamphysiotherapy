@@ -106,37 +106,13 @@ export function AppointmentForm() {
     }
 
     setSubmitting(true);
-    try {
-      const response = await fetch("/api/appointments", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
-      });
-      const data = await response.json();
-
-      if (!response.ok || !data.ok) {
-        if (data.fieldErrors) {
-          setErrors(data.fieldErrors);
-        }
-        setServerError(
-          data.error ||
-            "Please review the form details or call 9488505059 / 9487720977 directly."
-        );
-        return;
-      }
-
-      setResult({
-        submitted: Boolean(data.submitted),
-        mode: data.mode,
-        message: data.message,
-      });
-    } catch {
-      setServerError(
-        "Unable to submit right now. Please call 9488505059 / 9487720977 or send via WhatsApp."
-      );
-    } finally {
-      setSubmitting(false);
-    }
+    setResult({
+      submitted: false,
+      mode: "whatsapp_handoff",
+      message:
+        "Your details are validated. Click below to send this appointment request directly on WhatsApp or call 9488505059 / 9487720977.",
+    });
+    setSubmitting(false);
   }
 
   function buildWhatsAppHref(): string {

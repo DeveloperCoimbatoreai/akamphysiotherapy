@@ -17,15 +17,16 @@ export function AkamLogo({
   return (
     <span className={`inline-flex items-center gap-3 select-none ${className}`}>
       <span
-        className={`relative flex h-12 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border bg-[#0A4145] shadow-xs transition-transform duration-300 group-hover:scale-[1.03] ${
+        className={`relative flex h-12 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border bg-[#0A4145] shadow-xs transition-transform duration-300 group-hover:scale-[1.03] ${
           isLight ? "border-[#A47C34]/50" : "border-[#0A4145]/20"
         }`}
       >
         <Image
-          src="/brand/akam-logo-official.jpg"
+          src="/brand/akam-logo-4k.jpg"
           alt="AKAM Physiotherapy Centre Logo"
           fill
-          sizes="56px"
+          unoptimized
+          sizes="64px"
           className="object-contain p-0.5"
           priority
         />
@@ -40,11 +41,7 @@ export function AkamLogo({
           >
             AKAM
           </span>
-          <span
-            className={`mt-1 text-[10px] font-semibold uppercase tracking-[0.18em] ${
-              isLight ? "text-[#A47C34]" : "text-[#A47C34]"
-            }`}
-          >
+          <span className="mt-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#A47C34]">
             Physiotherapy Centre
           </span>
         </span>

@@ -124,26 +124,25 @@ export default function ContactPage() {
                   Area &amp; Directions
                 </span>
                 <h3 className="mt-2 font-display text-xl font-semibold text-[#072B2E]">
-                  Sundarapuram, Coimbatore
+                  Kurichi Industrial Estate, Coimbatore
                 </h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-[#3F5B5D]">
-                  AKAM Physiotherapy Centre serves patients across Sundarapuram
-                  and surrounding areas of Coimbatore. Call{" "}
+                  {BRAND.location} Call{" "}
                   <a
                     href={BRAND.phoneHref}
                     className="font-semibold text-[#0A4145] underline"
                   >
                     {BRAND.phoneDisplay}
                   </a>{" "}
-                  for exact landmark directions before your visit.
+                  for directions before your visit.
                 </p>
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Sundarapuram%2C+Coimbatore%2C+Tamil+Nadu"
+                  href="https://www.google.com/maps/search/?api=1&query=14%2F67+LIC+Colony%2C+3rd+Street%2C+Kurichi+Industrial+Estate%2C+Coimbatore+641021"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#A47C34] hover:underline"
                 >
-                  <span>View Sundarapuram, Coimbatore on Google Maps</span>
+                  <span>Open Address on Google Maps</span>
                   <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </div>

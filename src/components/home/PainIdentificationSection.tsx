@@ -1,11 +1,10 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import {
-  ArrowRight,
   CalendarCheck,
   Info,
   RotateCcw,
@@ -87,18 +86,12 @@ const PAIN_REGIONS: PainRegionConfig[] = [
   },
 ];
 
-function painLevelLabel(level: number): string {
-  if (level <= 3) return "Mild discomfort";
-  if (level <= 6) return "Moderate discomfort";
-  return "Significant discomfort";
-}
-
 export function PainIdentificationSection() {
   const prefersReducedMotion = useReducedMotion();
+  const viewportRef = useRef<HTMLDivElement>(null);
   const [bodyView, setBodyView] = useState<"front" | "back">("front");
   const [selectedId, setSelectedId] = useState<PainRegionId>("shoulder");
   const [isZoomed, setIsZoomed] = useState<boolean>(false);
-  const [painLevel, setPainLevel] = useState<number>(4);
 
   const selected =
     PAIN_REGIONS.find((r) => r.id === selectedId) || PAIN_REGIONS[1];
@@ -215,11 +208,20 @@ export function PainIdentificationSection() {
                 </div>
               </div>
 
-              {/* Aspect-Locked Figure with Smooth Camera Pan & Close-Up Zoom */}
-              <div className="relative z-10 mt-4 flex h-[430px] items-center justify-center overflow-hidden sm:h-[500px]">
+              {/* Aspect-Locked Figure with Smooth Camera Pan, Close-Up Zoom & Touch Drag */}
+              <div
+                ref={viewportRef}
+                className={`relative z-10 mt-4 flex h-[430px] items-center justify-center overflow-hidden sm:h-[500px] ${
+                  isZoomed ? "touch-none cursor-grab active:cursor-grabbing" : ""
+                }`}
+              >
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={bodyView}
+                    drag={isZoomed && !prefersReducedMotion}
+                    dragConstraints={viewportRef}
+                    dragElastic={0.18}
+                    dragMomentum={false}
                     initial={
                       prefersReducedMotion
                         ? false
@@ -350,35 +352,6 @@ export function PainIdentificationSection() {
                 </p>
               </div>
 
-              <div className="mt-6">
-                <div className="flex items-center justify-between text-sm">
-                  <label
-                    htmlFor="pain-level-slider"
-                    className="font-semibold text-[#072B2E]"
-                  >
-                    Optional Comfort / Pain Level (1–10)
-                  </label>
-                  <span className="rounded-full bg-[#F7F1E3] px-3 py-1 font-mono text-xs font-semibold text-[#8B6728]">
-                    {painLevel} / 10 · {painLevelLabel(painLevel)}
-                  </span>
-                </div>
-
-                <input
-                  id="pain-level-slider"
-                  type="range"
-                  min={1}
-                  max={10}
-                  value={painLevel}
-                  onChange={(e) => setPainLevel(Number(e.target.value))}
-                  className="mt-3 h-2 w-full cursor-pointer appearance-none rounded-full bg-[#E6EFEF] accent-[#A47C34]"
-                />
-                <div className="mt-1.5 flex justify-between font-mono text-[11px] text-[#3F5B5D]">
-                  <span>1 (Mild)</span>
-                  <span>5 (Moderate)</span>
-                  <span>10 (Severe)</span>
-                </div>
-              </div>
-
               <div className="mt-5 flex items-start gap-2.5 rounded-2xl border border-[#0A4145]/10 bg-[#F5F6F6]/70 p-3.5 text-xs leading-relaxed text-[#3F5B5D]">
                 <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#0A4145]" />
                 <span>
@@ -397,13 +370,6 @@ export function PainIdentificationSection() {
                 >
                   <CalendarCheck className="h-4 w-4" />
                   <span>Book An Evaluation</span>
-                </Link>
-                <Link
-                  href="/services"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0A4145] hover:text-[#A47C34]"
-                >
-                  <span>Explore Services</span>
-                  <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
             </div>

@@ -44,7 +44,9 @@ export const metadata: Metadata = {
     "Neuro Rehab",
   ],
   icons: {
-    icon: "/favicon.svg",
+    icon: "/brand/akam-favicon.png",
+    shortcut: "/brand/akam-favicon.png",
+    apple: "/brand/akam-favicon.png",
   },
   openGraph: {
     type: "website",
@@ -68,8 +70,10 @@ export default function RootLayout({
     telephone: `+91-${BRAND.phoneDisplay}`,
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Sundarapuram, Coimbatore",
+      streetAddress: "14/67 LIC Colony, 3rd Street, Kurichi Industrial Estate",
+      addressLocality: "Coimbatore",
       addressRegion: "Tamil Nadu",
+      postalCode: "641021",
       addressCountry: "IN",
     },
     areaServed: "Coimbatore",

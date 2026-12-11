@@ -94,15 +94,6 @@ export default function HomePage() {
               <p className="mt-4 rounded-2xl border border-[#0A4145]/15 bg-[#E6EFEF]/55 px-5 py-4 text-sm font-semibold text-[#0A4145]">
                 {BRAND.storyChain}
               </p>
-              <div className="mt-6">
-                <Link
-                  href="/about"
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-[#0A4145] transition hover:text-[#A47C34]"
-                >
-                  <span>Read Our Philosophy</span>
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
             </RevealSection>
           </div>
         </div>
@@ -149,22 +140,13 @@ export default function HomePage() {
       {/* 6. Featured Services */}
       <section className="akam-section bg-[#F5F6F6]">
         <div className="akam-container">
-          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-            <div className="max-w-2xl">
-              <span className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#A47C34]">
-                Clinical Care
-              </span>
-              <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#072B2E] sm:text-4xl">
-                Six Specialised Rehabilitation Services
-              </h2>
-            </div>
-            <Link
-              href="/services"
-              className="inline-flex items-center gap-2 rounded-full border border-[#0A4145]/25 bg-white px-5 py-2.5 text-sm font-semibold text-[#0A4145] transition hover:bg-[#E6EFEF]"
-            >
-              <span>All Services &amp; 3D Views</span>
-              <ArrowRight className="h-4 w-4" />
-            </Link>
+          <div className="max-w-2xl">
+            <span className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#A47C34]">
+              Clinical Care
+            </span>
+            <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#072B2E] sm:text-4xl">
+              Six Specialised Rehabilitation Services
+            </h2>
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -202,15 +184,6 @@ export default function HomePage() {
                           {c}
                         </span>
                       ))}
-                    </div>
-                    <div className="mt-5 pt-4 border-t border-[#0A4145]/10">
-                      <Link
-                        href={`/services#${service.slug}`}
-                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0A4145] transition group-hover:text-[#A47C34]"
-                      >
-                        <span>Explore Service</span>
-                        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                      </Link>
                     </div>
                   </div>
                 </article>

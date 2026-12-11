@@ -39,12 +39,12 @@ const SERVICE_VIDEO_SOURCES: Record<
     fallbackSrc:
       "https://videos.pexels.com/video-files/6111085/6111085-hd_1920_1080_25fps.mp4",
   },
-  "geriatric-care": {
+  "pediatric-care": {
     localSrc: "/videos/service-05-geriatric.mp4",
     fallbackSrc:
       "https://videos.pexels.com/video-files/7579835/7579835-hd_1920_1080_25fps.mp4",
   },
-  "fitness-general-body-fitness": {
+  "sports-fitness-specialist": {
     localSrc: "/videos/service-06-fitness.mp4",
     fallbackSrc:
       "https://videos.pexels.com/video-files/4536088/4536088-hd_1920_1080_25fps.mp4",
